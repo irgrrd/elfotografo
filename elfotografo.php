@@ -2272,7 +2272,7 @@
                     <span class="pkg-number">E / VIDEO BREVE</span>
                     <h3 class="pkg-name">Video Express</h3>
                     <p class="pkg-sub">Solo Video · Evento Corto ~2 hrs</p>
-                    <div class="pkg-price">$2,500<small> MXN</small></div>
+                    <div class="pkg-price">$2,200<small> MXN</small></div>
                     <p class="pkg-desc">Para ceremonias civiles, bautizos, graduaciones o eventos breves donde lo importante es tener el video del momento.</p>
                     <div class="pkg-rule"></div>
                     <ul class="pkg-list">
@@ -2376,7 +2376,7 @@
                     <span class="pkg-number">E / COMPROMISO</span>
                     <h3 class="pkg-name">Sesión de Compromiso</h3>
                     <p class="pkg-sub">Pre-Boda · Engagement</p>
-                    <div class="pkg-price">$2,500<small> MXN</small></div>
+                    <div class="pkg-price">$2,800<small> MXN</small></div>
                     <p class="pkg-desc">La sesión perfecta antes del gran día. Úsala para invitaciones, decoración del salón o simplemente como recuerdo del "sí, acepto".</p>
                     <div class="pkg-rule"></div>
                     <ul class="pkg-list">
@@ -2612,7 +2612,7 @@
                     <span class="pkg-number">B / PRODUCTO</span>
                     <h3 class="pkg-name">Fotografía de Producto</h3>
                     <p class="pkg-sub">E-commerce, menús y catálogos</p>
-                    <div class="pkg-price" style="color:#7ab3e0;">$2,500<small style="color:#3a6090;"> MXN</small></div>
+                    <div class="pkg-price" style="color:#7ab3e0;">$2,800<small style="color:#3a6090;"> MXN</small></div>
                     <p class="pkg-desc">Perfecto para restaurantes (apps de delivery), tiendas online o artesanos.</p>
                     <div class="pkg-rule"></div>
                     <ul class="pkg-list">
@@ -2625,7 +2625,7 @@
                     <span class="pkg-number">C / HÍBRIDO</span>
                     <h3 class="pkg-name">Día de Contenido Híbrido</h3>
                     <p class="pkg-sub">Batch Creation · Foto + Video Clips</p>
-                    <div class="pkg-price" style="color:#7ab3e0;">$2,500<small style="color:#3a6090;"> MXN</small></div>
+                    <div class="pkg-price" style="color:#7ab3e0;">$2,900<small style="color:#3a6090;"> MXN</small></div>
                     <p class="pkg-desc">Genera tu banco de contenido del mes en una sola visita intensiva.</p>
                     <div class="pkg-rule"></div>
                     <ul class="pkg-list">
@@ -2940,21 +2940,21 @@
                                     <option value="Sesión Clásica ($1,500 MXN)">Sesión Clásica ($1,500)</option>
                                     <option value="Sesión Premium con impresión ($2,500 MXN)">Sesión Premium con impresión ($2,500)</option>
                                     <option value="Sesión de Pareja ($1,800 MXN)">Sesión de Pareja ($1,800)</option>
-                                    <option value="Sesión de Compromiso / Engagement ($2,500 MXN)">Sesión de Compromiso / Engagement ($2,500)</option>
+                                    <option value="Sesión de Compromiso / Engagement ($2,800 MXN)">Sesión de Compromiso / Engagement ($2,800)</option>
                                     <option value="Paquete Graduación ($3,200 MXN)">Paquete Graduación ($3,200)</option>
                                     <option value="Sesión Infantil ($900 MXN)">Sesión Infantil ($900)</option>
                                     <option value="Cobertura Evento Escolar ($2,000 MXN)">Cobertura Evento Escolar ($2,000)</option>
                                 </optgroup>
                                 <optgroup label="🏢 Negocios & Marcas">
                                     <option value="Retrato Corporativo ($1,800 MXN)">Retrato Corporativo ($1,800)</option>
-                                    <option value="Fotografía de Producto ($2,500 MXN)">Fotografía de Producto ($2,500)</option>
-                                    <option value="Día de Contenido Híbrido ($2,500 MXN)">Día de Contenido Híbrido ($2,500)</option>
+                                    <option value="Fotografía de Producto ($2,800 MXN)">Fotografía de Producto ($2,800)</option>
+                                    <option value="Día de Contenido Híbrido ($2,900 MXN)">Día de Contenido Híbrido ($2,900)</option>
                                     <option value="Imagen Corporativa Completa — Producción Premium ($7,500 MXN)">Imagen Corporativa Completa — Producción Premium ($7,500)</option>
                                     <option value="Membresía Iguala Visual ($2,500 MXN/mes)">Membresía Iguala Visual ($2,500/mes)</option>
                                 </optgroup>
                                 <optgroup label="🎬 Video Solo">
                                     <option value="Video Recuerdo — Evento completo ($4,500 MXN)">Video Recuerdo — Evento completo ($4,500)</option>
-                                    <option value="Video Express — Evento breve ($2,500 MXN)">Video Express — Evento breve ($2,500)</option>
+                                    <option value="Video Express — Evento breve ($2,200 MXN)">Video Express — Evento breve ($2,200)</option>
                                     <option value="Video Corporativo — Negocio / Marca ($3,500 MXN)">Video Corporativo — Negocio / Marca ($3,500)</option>
                                 </optgroup>
                                 <optgroup label="📱 Contenido Social">
@@ -3836,7 +3836,6 @@
     function changeQty(field, delta) {
         const minVals = { impresiones: 0, marcos: 0 };
         const maxVals = { impresiones: 500, marcos: 5 };
-        const stepVals = { impresiones: 25, marcos: 1 };
 
         configState[field] = Math.min(maxVals[field],
             Math.max(minVals[field], configState[field] + delta));
@@ -3856,13 +3855,13 @@
 
         // Catalog packages for comparison
         const catalog = [
-            { name: 'Paquete Instantes', price: 1500 },
-            { name: 'Paquete Esencial', price: 3500 },
-            { name: 'Paquete Recuerdos', price: 6500 },
-            { name: 'Paquete Retrato', price: 7000 },
-            { name: 'Paquete Signature', price: 8000 },
-            { name: 'Paquete Deluxe', price: 9000 },
-            { name: 'Paquete Celebrity', price: 12500 },
+            { name: 'Paquete Instantes',          price: 1500  },
+            { name: 'Paquete Esencial',           price: 3500  },
+            { name: 'Paquete Recuerdos',          price: 6500  },
+            { name: 'Paquete Retrato',            price: 7000  },
+            { name: 'Paquete Signature',          price: 8000  },
+            { name: 'Paquete Deluxe',             price: 9000  },
+            { name: 'Paquete Celebrity',          price: 12500 },
         ];
 
         // Find closest
@@ -3893,14 +3892,20 @@
     }
 
     function sendConfigToWhatsApp() {
-        const horas  = configState.horas;
-        const total  = parseInt(
+        // Pedir nombre antes de enviar
+        const nombre = prompt('¿Cómo te llamas? (Para que Roberto pueda identificarte)');
+        if (nombre === null) return; // canceló el prompt
+        const nombreFinal = nombre.trim() || 'Cliente';
+
+        const horas = configState.horas;
+        const total = parseInt(
             document.getElementById('config-grand-total').textContent.replace(/[$,]/g,'')
         );
 
-        let msg = '¡Hola Roberto! 📸 Armé mi paquete personalizado en tu catálogo y quisiera cotizarlo.\n';
-        msg += '\n━━━━━━━━━━━━━━━━━━\n';
-        msg += '🛠️ *Mi configuración:*\n';
+        let msg = `¡Hola Roberto! 📸 Armé mi paquete personalizado en tu catálogo y quisiera cotizarlo.\n`;
+        msg += `\n━━━━━━━━━━━━━━━━━━\n`;
+        msg += `👤 *Nombre:* ${nombreFinal}\n`;
+        msg += `\n🛠️ *Mi configuración:*\n`;
 
         if (horas > 0)                 msg += `🕐 Cobertura: ${horas} hora(s)\n`;
         if (configState.video)         msg += '🎬 Video editado: Sí\n';
@@ -3920,12 +3925,14 @@
     }
 
     function scrollToConfigurator() {
-        // Show results first so section is visible
+        // Resetear estado del wizard para evitar inconsistencias
+        mode = 'all'; wType = null; wVideo = null;
         document.getElementById('wizard').style.display = 'none';
         document.getElementById('results').style.display = 'block';
         document.getElementById('reset-area').style.display = 'block';
-        // Show all sections
+        // Mostrar todas las secciones
         document.querySelectorAll('[id^="sec-"]').forEach(s => s.style.display = 'block');
+        document.querySelectorAll('.filterable').forEach(c => c.style.display = 'block');
         setTimeout(() => {
             document.getElementById('sec-configurador').scrollIntoView({ behavior: 'smooth', block: 'start' });
         }, 100);
@@ -3950,8 +3957,7 @@
         if (valEl) valEl.textContent = saving > 0 ? `$${saving.toLocaleString()}` : '$0';
         if (detEl) detEl.textContent = `${visits} ${label[type]} × $${unitPrice.toLocaleString()} = $${totalSeparate.toLocaleString()} · Membresía = $${membership.toLocaleString()}`;
     }
-    // Init on load
-    document.addEventListener('DOMContentLoaded', () => { calcSaving(); initReveal(); });
+    // Init on load — calcSaving se llama también aquí para evitar doble DOMContentLoaded
 
     /* ────────────── SHARE REFERRAL ────────────── */
     function shareReferral() {
@@ -4039,8 +4045,9 @@
         els.forEach(el => obs.observe(el));
     }
 
-    // Init once the DOM is ready
+    // Init once the DOM is ready — único punto de entrada
     document.addEventListener('DOMContentLoaded', () => {
+        calcSaving();
         initReveal();
     });
 </script>
